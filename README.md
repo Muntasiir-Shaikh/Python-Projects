@@ -1,4 +1,4 @@
-# Intermediate Python Projects
+# Python Projects
 
 A collection of Python practice projects organized by difficulty. The repository contains **18 projects** across three folders.
 
